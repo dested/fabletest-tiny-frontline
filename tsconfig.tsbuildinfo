@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/engine/mapgen.ts","./src/engine/render.ts","./src/engine/rng.ts","./src/engine/tiles.ts","./src/game/selftest.ts","./src/game/sfx.ts","./src/game/state.ts","./src/game/units.ts","./src/ui/gameview.tsx","./src/ui/worldbuilder.tsx"],"version":"5.9.3"}
